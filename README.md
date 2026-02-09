@@ -9,10 +9,6 @@ This project gives a user an opportunity to encrypt/decrypt his message. User is
 ## **Authors**
 
     • Polina Filippova
-      
-    • Azeem Ahamed Mohamed Rilwan
-      
-    • Pankaj Omprakash Kela
 
 ## **How to install**
 
